@@ -36,6 +36,6 @@ export const socials: SocialLink[] = [
   {
     name: "CodeChef",
     icon: "/social/codechef.svg",
-    href: "https://www.codechef.com/users/team_fish_34",
+    href: "https://www.codechef.com/users/cassie7",
   },
 ];
